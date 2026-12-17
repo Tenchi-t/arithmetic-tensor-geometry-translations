@@ -17,7 +17,7 @@ Dentro de cada carpeta debe haber:
 - `arithmetic-tensor-geometry-intro.pdf` (compilado sin errores y sin desbordamientos)
 
 ### 2. Créditos y transparencia
-- Conserva siempre el crédito al autor original: **Zeta-walker** (`https://github.com/Zeta-walker/math-notes`).
+- Conserva siempre el crédito exigido por el autor original: **Kentaro Okamoto (Zeta-walker)**, *«数論的テンソル幾何入門（学習用）»*, `https://zeta-walker.github.io/math-notes/arithmetic-tensor-geometry-intro.pdf` (`https://github.com/Zeta-walker/math-notes`), e indica explícitamente cualquier modificación realizada.
 - Añade tu nombre (y, si usaste herramientas de apoyo o IA, indícalo con transparencia) tanto en la portada/créditos del `.tex`/`.pdf` como en la tabla de idiomas del `README.md`.
 - Ante cualquier duda matemática o discrepancia terminológica, prioriza el artículo original *Arithmetic tensor geometry* (`paper.pdf`, OpenAI, 9 de diciembre de 2026) frente a notas secundarias (`book.pdf`).
 - Mantén explícita la distinción entre resultados elementales demostrados de forma autocontenida, teoremas citados y afirmaciones de prepublicaciones aún sin revisión por pares.
@@ -47,7 +47,7 @@ Each language folder should contain:
 - `arithmetic-tensor-geometry-intro.pdf` (compiled cleanly with no errors or overflows)
 
 ### 2. Credits & Transparency
-- Always credit the original author: **Zeta-walker** (`https://github.com/Zeta-walker/math-notes`).
+- Always include the credit required by the original author: **Kentaro Okamoto (Zeta-walker)**, *“数論的テンソル幾何入門（学習用）”*, `https://zeta-walker.github.io/math-notes/arithmetic-tensor-geometry-intro.pdf` (`https://github.com/Zeta-walker/math-notes`), and explicitly state any modifications made.
 - List yourself as translator (and transparently disclose any AI/assistant tools used) in the PDF front matter and in the `README.md` language table.
 - Use the primary preprint *Arithmetic tensor geometry* (OpenAI, December 9, 2026) as the ground truth in case of any discrepancy with secondary notes.
 - Preserve clear distinctions between self-contained proved results, cited theorems, and unreviewed preprint claims.
